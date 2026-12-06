@@ -1,0 +1,28 @@
+# CMake / Build directories
+build/
+build-*/
+out/
+CMakeUserPresets.json
+
+# Compiled release deliverables (distributed via GitHub Releases)
+dist/
+*.exe
+*.dll
+*.obj
+*.o
+*.lib
+*.a
+*.pdb
+*.ilk
+*.log
+
+# Runtime user configs & capability caches
+BrightnessMini.ini
+BrightnessMini.caps.ini
+
+# IDE / OS
+.vscode/
+.vs/
+.idea/
+.DS_Store
+Thumbs.db
