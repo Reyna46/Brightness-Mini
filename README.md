@@ -6,6 +6,22 @@ Built with zero Electron, Chromium, WebView, .NET, Python, or Qt — delivering 
 
 ---
 
+## Screenshots
+
+<p align="center">
+  <img src="docs/screenshots/tray-popup.png" width="320" alt="Brightness Mini Compact Tray Popup" />
+</p>
+
+| Profiles & Brightness Limits | Monitor & PC Power Manager |
+| :---: | :---: |
+| ![Profiles & Limits](docs/screenshots/control-center-profiles.png) | ![Power Manager](docs/screenshots/control-center-power.png) |
+
+| Eco Mode, Warmth (f.lux) Auto Schedule & Global Hotkeys |
+| :---: |
+| <img src="docs/screenshots/control-center-settings.png" width="600" alt="App Settings, Eco Mode & Hotkeys" /> |
+
+---
+
 ## Core Capabilities
 
 ### 1. Compact Tray Popup, Warmth (f.lux) & Fast Brightness Control
